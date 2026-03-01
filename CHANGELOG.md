@@ -1,0 +1,9 @@
+# Changelog
+
+All notable changes to this bot project are recorded here.
+
+## 2026-03-01 12:23:15. UTC
+- Request: i want to build a bot tha actively tracking raydium and clanker for new pair of listing ,i want the output of the bot show information like contract address ,pair ,token infos ,liquidity... also a redirect link to the p…
+- Summary: Implemented a Telegram-only Raydium pair alert bot with MongoDB-backed per-chat settings and per-chat deduplication, plus a background polling loop. Added /start, /help, /status, and /settings with group-admin protectio…
+- Files: .env.sample, DOCS.md, package.json, src/bot.js, src/commands/help.js, src/commands/loader.js, src/commands/settings.js, src/commands/start.js, src/commands/status.js, src/features/agent.js, src/index.js, src/lib/config.js, src/lib/db.js, src/lib/safeErr.js (+…
+
